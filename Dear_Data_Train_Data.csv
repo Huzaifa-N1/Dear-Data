@@ -1,0 +1,35 @@
+,Outward Journey,,,,,Return Journey,,,
+Date,"Seat Type
+(2 or 4)","Initial Passengers
+(excl. self)","Peak Passengers
+(incl. self)","Remaining Passengers
+(excl. self)",,"Seat Type
+(2 or 4)","Initial Passengers
+(excl. self)","Peak Passengers
+(incl. self)","Remaining Passengers
+(excl. self)"
+Monday (12 Oct),4,1,4,1,,4,3,4,2
+Tuesday (13 Oct),4,2,4,0,,2,0,1,0
+Wednesday (14 Oct),2,0,1,0,,2,2,2,1
+Thursday (15 Oct),2,0,1,0,,2,1,2,0
+Friday (16 Oct),2,0,1,0,,2,1,2,0
+Monday (19 Oct),4,2,3,1,,4,1,4,0
+Tuesday (20 Oct),4,3,4,1,,2,0,1,0
+Wednesday (21 Oct),4,3,4,2,,2,0,2,0
+Thursday (22 Oct),2,0,1,0,,4,2,3,0
+Friday (23 Oct),4,0,4,1,,4,2,4,2
+Monday (26 Oct),4,3,4,1,,2,1,2,1
+Tuesday (27 Oct),2,1,2,1,,2,1,2,0
+Wednesday (28 Oct),2,1,2,0,,4,2,4,1
+Thursday (29 Oct),2,1,2,1,,2,0,2,1
+Friday (30 Oct),2,0,2,0,,2,1,2,0
+Monday (02 Nov),4,2,3,1,,2,0,2,1
+Tuesday (03 Nov),2,0,2,1,,2,0,1,0
+Wednesday (04 Nov),2,1,2,1,,4,2,3,1
+Thursday (05 Nov),2,0,2,0,,2,1,2,0
+Friday (06 Nov),2,0,1,0,,2,1,2,1
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
